@@ -1,1 +1,1 @@
-Welcome to the rzning.github.io wiki!
+Welcome to the [rzning.github.io](http://rzning.com) wiki!
