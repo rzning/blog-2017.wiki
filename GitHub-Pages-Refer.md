@@ -2,6 +2,8 @@
 
 ## By [Jekyll]
 
+[babel/babel.github.io][babel]
+
 [yarnpkg/website][yarn]
 
 [bower/bower.github.io][bower]
@@ -31,6 +33,7 @@ https://github.com/jekyll/jekyll/wiki/sites
 
 
 [Jekyll]: <https://github.com/jekyll/jekyll>
+[babel]: <https://github.com/babel/babel.github.io>
 [yarn]: <https://github.com/yarnpkg/website>
 [bower]: <https://github.com/bower/bower.github.io>
 [maker.js]: <https://github.com/Microsoft/maker.js/tree/gh-pages>
