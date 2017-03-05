@@ -19,6 +19,8 @@
 
 [Huxpro/huxpro.github.io][p:huxpro]
 
+[mojombo/mojombo.github.io][p:mojombo]
+
 
 ## .nojekyll
 
@@ -43,3 +45,4 @@ https://github.com/jekyll/jekyll/wiki/sites
 [accumulo]: <https://github.com/apache/accumulo-website>
 
 [p:huxpro]: <https://github.com/Huxpro/huxpro.github.io>
+[p:mojombo]: <https://github.com/mojombo/mojombo.github.io>
