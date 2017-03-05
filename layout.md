@@ -1,22 +1,23 @@
 # 页面布局
 
-## 关于分类
+## 关于页头分类
 
 Home Blog Projects Toots About
 
-Blog categories photos timeline
+tags categories photos timeline
 
-Newest Articles Projects Books Videos Photos Search
+Newest Articles Books Videos Photos Search
 
-blog links about
+links favorite
 
-Home About Themes Gallery
-
-Home Blog Categories Tags About
+Themes Gallery
 
 webblog links quotes
 
+---
 
+Home Blog Categories Tags Toots About
 
+主页 文章 分类 标签 工具 关于
 
 
