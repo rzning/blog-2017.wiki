@@ -21,6 +21,7 @@
 
 [mojombo/mojombo.github.io][p:mojombo]
 
+[HugoGiraudel/jekyll-boilerplate][p:HugoGiraudel]
 
 ## .nojekyll
 
@@ -46,3 +47,4 @@ https://github.com/jekyll/jekyll/wiki/sites
 
 [p:huxpro]: <https://github.com/Huxpro/huxpro.github.io>
 [p:mojombo]: <https://github.com/mojombo/mojombo.github.io>
+[p:HugoGiraudel]: <https://github.com/HugoGiraudel/jekyll-boilerplate>
